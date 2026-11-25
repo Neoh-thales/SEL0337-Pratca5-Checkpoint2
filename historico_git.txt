@@ -1,0 +1,29 @@
+commit e3ceeddcba9ebdcf5d9fc64737de99e39f2da07b
+Author: Thales Aguiar <thales.v.aguiar@proton.me>
+Date:   Tue Nov 24 21:57:31 2026 -0300
+
+    Adiciona unit file do systemd (blink.service)
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+commit 9bcab4d341177f26b9e56512880454a5f1ca372b
+Author: Thales Aguiar <thales.v.aguiar@proton.me>
+Date:   Tue Nov 24 21:57:31 2026 -0300
+
+    Adiciona scripts Python do Checkpoint 1 (blink e ExecStop)
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+commit 8b068f383e2332a45e64e04f70a9dd0413f51b8f
+Author: Thales Aguiar <thales.v.aguiar@proton.me>
+Date:   Tue Nov 24 21:57:31 2026 -0300
+
+    Adiciona .gitignore (ignora token do GitHub e arquivos gerados)
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+commit 58b17d38f8ee1be01074d372236d38b9b2ace68b
+Author: Thales Aguiar <thales.v.aguiar@proton.me>
+Date:   Tue Nov 24 21:55:40 2026 -0300
+
+    first commit
