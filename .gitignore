@@ -1,0 +1,14 @@
+# Token de acesso do GitHub: fica na Raspberry Pi para o "git push",
+# mas NUNCA deve ir para o repositorio
+token*.txt
+*.token
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.pyc
+
+# Arquivos de editor e do sistema
+*.swp
+*~
+.vscode/
+.DS_Store
